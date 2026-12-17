@@ -35,3 +35,7 @@ Survive the night until dawn. Built with Godot 4 for PC, with Android/iOS to fol
 
 Code is released under the [MIT License](LICENSE).
 Art and audio may have separate licenses; see `assets/CREDITS.md`.
+
+## Story
+The great fire that protected Emberfall has gone out, and Shadows now roam the forest.
+You are Wren, the last lantern keeper. Survive until dawn to relight the fire.
